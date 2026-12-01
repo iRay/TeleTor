@@ -2,7 +2,7 @@ aiohttp==3.7.4
 async-timeout==3.0.1
 attrs==18.2.0
 chardet==3.0.4
-idna==2.7
+idna==3.15
 multidict==4.4.2
 PyYAML>=4.2b1
 six==1.11.0
